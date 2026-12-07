@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gravador de Tutoriais</string>
+
+    <!-- Estados -->
+    <string name="status_idle">Pronto a gravar.</string>
+    <string name="status_countdown">A preparar a gravação…</string>
+    <string name="status_recording">● A gravar. Usa a notificação para pausar ou parar.</string>
+    <string name="status_paused">⏸ Em pausa.</string>
+
+    <!-- Definições -->
+    <string name="label_quality">Qualidade do vídeo</string>
+    <string-array name="quality_options">
+        <item>720p (ficheiros mais leves)</item>
+        <item>1080p (recomendado)</item>
+        <item>Resolução nativa do ecrã</item>
+    </string-array>
+    <string name="label_mic">Gravar a minha narração (microfone)</string>
+    <string name="label_countdown">Contagem decrescente de 3 segundos</string>
+
+    <!-- Botões -->
+    <string name="btn_start">Iniciar gravação</string>
+    <string name="btn_stop">Parar gravação</string>
+    <string name="btn_open_last">Ver último vídeo</string>
+    <string name="btn_show_touches">Ativar «Mostrar toques»</string>
+    <string name="action_pause">Pausa</string>
+    <string name="action_resume">Retomar</string>
+    <string name="action_stop">Parar</string>
+
+    <!-- Notificações -->
+    <string name="channel_recording">Gravação em curso</string>
+    <string name="channel_done">Gravações concluídas</string>
+    <string name="notif_preparing">A preparar…</string>
+    <string name="notif_countdown">A gravação começa em %1$d…</string>
+    <string name="notif_recording">A gravar o ecrã</string>
+    <string name="notif_paused">Em pausa</string>
+    <string name="notif_saved_title">Tutorial guardado</string>
+    <string name="notif_saved_text">Em Filmes/Tutoriais. Toca para ver.</string>
+
+    <!-- Mensagens -->
+    <string name="capture_cancelled">Gravação cancelada.</string>
+    <string name="warn_no_mic">Sem permissão do microfone: o vídeo será gravado sem som.</string>
+    <string name="warn_no_notifications">Sem permissão de notificações: para parar, volta a abrir esta app.</string>
+    <string name="err_storage_permission">É preciso autorizar o armazenamento para guardar os vídeos.</string>
+    <string name="err_foreground">O Android não deixou iniciar o serviço de gravação.</string>
+    <string name="err_projection">Não foi possível obter autorização para captar o ecrã.</string>
+    <string name="err_recorder">O gravador do telemóvel deu um erro. Tenta uma qualidade mais baixa.</string>
+    <string name="err_start">Não foi possível iniciar a gravação: %1$s</string>
+    <string name="err_empty">A gravação foi demasiado curta e não ficou guardada.</string>
+    <string name="err_no_player">Não há nenhuma app instalada para abrir vídeos.</string>
+    <string name="err_video_gone">O último vídeo já não está disponível.</string>
+
+    <!-- Mostrar toques -->
+    <string name="dev_title">Mostrar toques</string>
+    <string name="dev_enable_first">Primeiro é preciso ativar as Opções de programador:\n\n1. Abre «Acerca do telefone» (em alguns telemóveis: «Informações do software»).\n2. Toca 7 vezes em «Número de compilação».\n3. Volta a esta app e carrega outra vez neste botão.</string>
+    <string name="dev_show_touches">Nas Opções de programador, desce até à secção «Entrada» e ativa «Mostrar toques». Assim os teus alunos veem um círculo onde tocas.</string>
+    <string name="open_about_phone">Abrir «Acerca do telefone»</string>
+    <string name="open_dev_options">Abrir Opções de programador</string>
+
+    <!-- Dicas -->
+    <string name="tips_title">Dicas para bons tutoriais</string>
+    <string name="tips_body">• Ativa «Mostrar toques» (botão abaixo) para se ver onde tocas.\n• Liga o modo «Não incomodar» para não aparecerem notificações no vídeo.\n• Grava sempre na mesma orientação (vertical ou horizontal).\n• Os vídeos ficam em Filmes/Tutoriais e aparecem na Galeria.\n• Quando paras pela barra de notificações, os últimos segundos mostram essa barra: corta-os na edição.\n• Apps protegidas (bancos, Netflix…) aparecem a preto, por regra do Android.\n• No Android 14 ou mais recente podes escolher gravar só uma app em vez do ecrã inteiro.</string>
+</resources>

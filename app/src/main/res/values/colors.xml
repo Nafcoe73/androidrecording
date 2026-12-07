@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#4E3A8C</color>
+    <color name="primary_dark">#36276A</color>
+    <color name="record">#D8432F</color>
+    <color name="background">#FAF8FC</color>
+    <color name="text_primary">#222222</color>
+    <color name="text_secondary">#5F5A6B</color>
+    <color name="ic_launcher_background">#4E3A8C</color>
+</resources>
